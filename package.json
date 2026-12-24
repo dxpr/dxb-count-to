@@ -26,6 +26,6 @@
   },
   "homepage": "https://github.com/dxpr/dxb-count-to#readme",
   "devDependencies": {
-    "terser": "^5.19.2"
+    "terser": "^5.51.4"
   }
-} 
+}
